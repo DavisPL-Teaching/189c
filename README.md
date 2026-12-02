@@ -54,7 +54,7 @@ at any time prior to the last day of class.
 ## Course Description
 
 In today's world, software is increasingly more complicated, and seems to malfunction in increasingly surprising ways.
-Is it possible to develop software such that it is impossible for things to go wrong?
+Is it possible to develop software such that it is mathematically impossible for things to go wrong?
 What tools might we use to save effort when developing mathematical proofs about software?
 And what does it mean for software to be correct or incorrect?
 
